@@ -1,0 +1,5 @@
+data_dir: ./data
+
+# Set the configs of data loading.
+load_rgb: False
+downsample_factor: 3
